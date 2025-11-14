@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --clr-primary-400: hsl(158, 36%, 37%);
+    --clr-primary-500: hsl(158, 36%, 20%);
+
+    --clr-secondary-200: hsl(30, 38%, 92%);
+
+    --clr-neutral-900: hsl(212, 21%, 14%);
+    --clr-neutral-400: hsl(228, 12%, 48%);
+    --clr-neutral-100: hsl(0, 0%, 100%);
+
+    --ff-accent: "Fraunces", serif;
+    --ff-base: "Montserrat", sans-serif;
+    /* ff betyr font family */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--ff-base);
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+section {
+    background-color: var(--clr-secondary-200);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.produkt {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+    max-width: 600px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    margin: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+
+
+}
+
+.produkt-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px;
+
+}
+
+.produkt-type {
+    color: var(--clr-neutral-400);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+
+.produkt-tittel {
+    line-height: 1;
+    font-family: var(--ff-accent);
+}
+
+.produkt-tekst {
+    line-height: 1.5;
+    color: var(--clr-neutral-400);
+
+}
+
+.pris-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.produkt-pris {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--clr-primary-400);
+}
+
+.produkt-pris-gammel {
+    text-decoration: line-through;
+    color: var(--clr-neutral-400);
+}
+
+
+.btn {
+    background-color: var(--clr-primary-400);
+    color: var(--clr-neutral-100);
+    padding: 15px;
+    border-radius: 10px;
+    border: 0;
+    font-weight: bold;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn:hover {
+    background-color: var(--clr-primary-500);
+}
+
+.btn img {
+    width: 16px;
+}
+
+.produkt-bilde .mobile {
+    display: none;
+}
+
+
+@media (width < 524px) {
+    .produkt {
+        grid-template-columns: 1fr;
+        margin: 0;
+        border-radius: 0;
+
+    }
+
+    .produkt-content {
+        gap: 30px;
+    }
+
+    .produkt-bilde .mobile {
+        display: block;
+    }
+
+    .produkt-bilde .desktop {
+        display: none;
+    }
+
+
+}
